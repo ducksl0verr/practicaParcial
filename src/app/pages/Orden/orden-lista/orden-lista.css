@@ -1,0 +1,53 @@
+#contenedor{
+    padding: 30px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 10px;
+}
+
+h2{
+    padding: 15px;
+    background-color: antiquewhite;
+    border-radius: 10px;
+    font-weight: bold;
+}
+
+.buscador{
+    display: flex;
+    flex-direction: column;
+    background-color: antiquewhite;
+    border-radius: 8px;
+    align-items: center;
+}
+
+.buscador input{
+    background-color: rgb(155, 80, 80);
+    border: 1px solid olive;
+    border-radius: 10px;
+    color: antiquewhite;
+}
+
+ul{
+    list-style: none;
+    background-color: antiquewhite;
+    padding: 10px;
+    border-radius: 10px;
+}
+p{
+    font-weight: bold;
+}
+
+button{
+    padding: 5px;
+    background-color: olive;
+    color: antiquewhite;
+    border-radius: 10px;
+    border: 3px solid antiquewhite;
+    transition: background-color 0.3s;
+}
+
+button:hover{
+    background-color: rgb(100, 100, 1);
+    color: antiquewhite;
+}

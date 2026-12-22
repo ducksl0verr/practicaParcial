@@ -1,0 +1,33 @@
+header{
+    background-color: antiquewhite;
+    padding: 15px 30px;
+
+    display: flex;
+    justify-content: space-between;
+}
+
+nav{
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+
+nav p {
+    cursor: pointer;
+    padding: 10px 15px;
+    border-radius: 8px;
+    transition: background-color 0.3s;
+}
+
+p {
+background-color: rgb(247, 225, 197);
+}
+
+h1{
+    cursor: pointer
+}
+
+nav p:hover{
+    color: rgb(107, 107, 1);
+    background-color:rgb(247, 205, 152);
+}

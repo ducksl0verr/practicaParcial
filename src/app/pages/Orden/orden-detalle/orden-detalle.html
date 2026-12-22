@@ -1,0 +1,14 @@
+<article id="tarjeta">
+    <h2>Orden de regalo de {{ orden()?.name }} </h2>
+
+    <p><b> Edad: </b> {{ orden()?.age }} años.</p>
+    <p><b>Regalo pedido: </b> {{ orden()?.requestedGift }} </p>
+    <p><b>Estado del pedido: </b> {{ orden()?.status }} </p>
+    <p><b>Notas: </b> {{ orden()?.notes }} </p>
+
+    <div id="acciones">
+        <button (click)="borrar(orden()?.id!)">Eliminar orden</button>
+        <button [routerLink]="['/formulario', orden()?.id]">Editar orden</button>
+        <button [routerLink]="['/ordenes']">Volver a la lista</button>
+    </div>
+</article>

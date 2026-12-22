@@ -1,0 +1,25 @@
+#contenedor{
+    padding: 30px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+h2{
+    padding: 20px;
+    background-color: antiquewhite;
+    border-radius: 15px;
+    border: 5px solid brown;
+}
+
+form{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    background-color: antiquewhite;
+    border-radius: 8px;
+}
+form button{
+    display: flex;
+    flex-direction: row;
+}

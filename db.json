@@ -1,0 +1,29 @@
+{
+  "orders": [
+    {
+      "id": "1",
+      "name": "Joni Cabrera",
+      "age": 6,
+      "requestedGift": "Un dragon cebador de mate",
+      "status": "Complicado",
+      "notes": "Lo estamos entrenando, llega para enero"
+    },
+    {
+      "id": "2",
+      "name": "Lucrecia Bazan",
+      "age": 9,
+      "requestedGift": "Un asado con Paredes",
+      "status": "Complicado",
+      "notes": "Vemos que hacemos.."
+    },
+    {
+      "name": "Fen",
+      "age": 7,
+      "requestedGift": "Un auto ",
+      "status": "En proceso",
+      "notes": "",
+      "id": "RuovLx5vXPc"
+    }
+  ],
+  "$schema": "./node_modules/json-server/schema.json"
+}

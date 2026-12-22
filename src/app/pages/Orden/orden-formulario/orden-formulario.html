@@ -1,0 +1,79 @@
+<div id="contenedor">
+    
+<h2>Datos del pedido: </h2>
+<form (submit)="onSubmit($event)" novalidate>
+    @if(error()){
+        <p> {{ error() }} </p>
+    }
+
+    <div>
+        <label>Nombre: </label>
+        <input
+        type="text"
+        [formField]="ordenForm.name"
+        placeholder="Fénix">
+    </div>
+    @if(this.ordenForm.name().touched() && this.ordenForm.name().invalid()){
+        @for(error of ordenForm.name().errors(); track error){
+            {{ error.message }}
+        }
+    }
+
+    <div>
+        <label>Edad: </label>
+        <input
+        type="number"
+        [formField]="ordenForm.age"
+        placeholder="7">
+    </div>
+    @if(this.ordenForm.age().touched() && this.ordenForm.age().invalid()){
+        @for(error of ordenForm.age().errors(); track error){
+            {{ error.message }}
+        }
+    }
+
+    <div>
+        <label>Regalo pedido: </label>
+        <input
+        type="text"
+        [formField]="ordenForm.requestedGift"
+        placeholder="Un dinosaurio">
+    </div>
+    @if(this.ordenForm.requestedGift().touched() && this.ordenForm.requestedGift().invalid()){
+        @for(error of ordenForm.requestedGift().errors(); track error){
+            {{ error.message }}
+        }
+    }
+
+    <div>
+        <label>Estado del pedido: </label>
+        <select [formField]="ordenForm.status">
+            <option value="Finalizado">Finalizado</option>
+            <option value="En proceso">En proceso</option>
+            <option value="Complicado">Complicado</option>
+        </select>
+    </div>
+    @if(this.ordenForm.status().touched() && this.ordenForm.status().invalid()){
+        @for(error of ordenForm.status().errors(); track error){
+            {{ error.message }}
+        }
+    }
+
+    <div>
+        <label>Notas del niño: </label>
+        <textarea
+        [formField]="ordenForm.notes">
+        </textarea>
+    </div>
+    @if(this.ordenForm.notes().touched() && this.ordenForm.notes().invalid()){
+        @for(error of ordenForm.notes().errors(); track error){
+            {{ error.message }}
+        }
+    }
+
+    <button
+    type="submit"
+    [disabled]="cargando()">Guardar</button>
+    <button [routerLink]="['/ordenes']">Volver</button>
+</form>
+</div>

@@ -1,0 +1,30 @@
+<div id="contenedor">
+    <h2>Ordenes de regalos para Santa</h2>
+
+    <div class="buscador">
+        <label>Buscar</label>
+        <input
+        type="search"
+        placeholder="Pepito..."
+        [value]="busqueda()"
+        (input)="busqueda.set($any($event.target).value)">
+
+        <span>
+            {{ filtrados().length }} de {{ ordenes().length }}
+        </span>
+    </div>
+    @if(ordenes().length > 0){
+        @for(o of filtrados(); track $index){
+            <ul>
+                <li>
+                    <p> {{ o.name }} - Edad: {{ o.age }} </p>
+                    <button [routerLink]="['/formulario', o.id]">Editar orden</button>
+                    <button [routerLink]="['/orden', o.id]">Ver detalles</button>
+                    <button (click)="eliminarOrden(o.id!)">Eliminar</button>
+                </li>
+            </ul>
+        }
+    } @else {
+        <p>No se han encontrado pedidos para Santa.</p>
+    }
+</div>
